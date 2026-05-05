@@ -41,5 +41,8 @@ The models were evaluated and visualized using graphs showing trends, seasonalit
 - Visualization of results
 - Performance evaluation of models
 
+##  Visualizations
+Images are available in the /images folder.
+
 ##  Purpose
 This project was developed to strengthen my skills in data analysis, time series forecasting, and machine learning techniques.
